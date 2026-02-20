@@ -9,7 +9,7 @@ A workshop project for deploying a Linux virtual machine on Microsoft Azure usin
 - [Terraform](https://www.terraform.io/downloads) v4.4.0 or later
 - [Azure CLI](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) (latest)
 - An Azure account with an active subscription
-- SSH client (built into Linux/macOS; use Git Bash on Windows)
+- SSH client
 
 ---
 
